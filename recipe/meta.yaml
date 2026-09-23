@@ -1,13 +1,13 @@
 {% set name = "espnet_model_zoo" %}
-{% set version = "0.1.7" %}
+{% set version = "0.1.11" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/espnet_model_zoo-{{ version }}.tar.gz
-  sha256: 61d88a1898d7d6bfebeb51100f194fa7fc9b68f959913255ee5ccf68090465b0
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/espnet_model_zoo-{{ version }}.tar.gz
+  sha256: 84bf9a0d02be1eaecaaee5c20a7e8659d358842a5b962ab3adb10cf8301045d1
 
 build:
   entry_points:
